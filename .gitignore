@@ -7,8 +7,7 @@ opengl/.vs/
 **/vcpkg_installed/
 .DS_STORE
 
-/output/pdf/
-
-/benchmarks/**/*.ppm
-/benchmarks/**/*.log
-/benchmarks/**/chrome-runner.json
+/artigo/
+/output/
+benchmarks/
+/webgpu/scripts/benchmark-*
