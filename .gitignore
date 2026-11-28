@@ -1,0 +1,14 @@
+node_modules/
+dist/
+server.log
+server-error.log
+opengl/build/
+opengl/.vs/
+**/vcpkg_installed/
+.DS_STORE
+
+/output/pdf/
+
+/benchmarks/**/*.ppm
+/benchmarks/**/*.log
+/benchmarks/**/chrome-runner.json
